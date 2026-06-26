@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Städchecklista</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Städchecklista</h1>
+    <p id="progress" aria-live="polite">0 av 9 uppgifter klara</p>
+
+    <ul id="checklist">
+      <li>
+        <label>
+          <input type="checkbox" data-task="Plocka undan" />
+          Plocka undan
+        </label>
+      </li>
+      <li>
+        <label>
+          <input type="checkbox" data-task="Diska" />
+          Diska
+        </label>
+      </li>
+      <li>
+        <label>
+          <input type="checkbox" data-task="Dammtorka" />
+          Dammtorka
+        </label>
+      </li>
+      <li>
+        <label>
+          <input type="checkbox" data-task="Torka av köksytor" />
+          Torka av köksytor
+        </label>
+      </li>
+      <li>
+        <label>
+          <input type="checkbox" data-task="Rengöra toaletten" />
+          Rengöra toaletten
+        </label>
+      </li>
+      <li>
+        <label>
+          <input type="checkbox" data-task="Rengöra kattlådan" />
+          Rengöra kattlådan
+        </label>
+      </li>
+      <li>
+        <label>
+          <input type="checkbox" data-task="Dammsuga" />
+          Dammsuga
+        </label>
+      </li>
+      <li>
+        <label>
+          <input type="checkbox" data-task="Skura" />
+          Skura
+        </label>
+      </li>
+      <li>
+        <label>
+          <input type="checkbox" data-task="Tömma sopor" />
+          Tömma sopor
+        </label>
+      </li>
+    </ul>
+
+    <button id="reset-btn" type="button">Nollställ checklista</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
